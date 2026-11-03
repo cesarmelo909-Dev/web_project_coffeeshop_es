@@ -1,10 +1,9 @@
-
 /* Este seria mi Setup general del mi header*/
 
 header {
-  background-color: #FFFFFF;
-  background-image: url("background_header.svg");
-  background-size:cover;
+  background-color: #ffffff;
+  background-image: url("../Images/background_header.svg");
+  background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   min-height: 720px;
@@ -12,7 +11,6 @@ header {
   height: 100vh;
   position: relative;
 }
-
 
 /* Este seria mi Setup general de mi body*/
 
@@ -28,12 +26,14 @@ body {
 }
 
 @media (min-width: 1600px) {
-    body{margin: auto;}
+  body {
+    margin: auto;
+  }
 }
 
 /* Esto debe ser lo que contiene la primera altura de mi Web - Header top*/
 
-.header-top {
+.header__top {
   display: flex;
   flex-direction: row;
   padding: 30px;
@@ -41,7 +41,8 @@ body {
   align-items: center;
 }
 
-a{color: black;
+a {
+  color: black;
   font-style: normal;
   text-decoration: none;
   font-family: "Inter", "Arial", sans-serif;
@@ -51,11 +52,11 @@ a{color: black;
   line-height: 20px;
 }
 
-.logo{
+.logo {
   margin: 0;
 }
 
-.nav-links {
+.nav__links {
   display: flex;
   margin: 0;
   padding: 0;
@@ -63,29 +64,30 @@ a{color: black;
   list-style: none;
 }
 
-.span-accent{
-  font-family:"Noto Serif", "Times New Roman", serif;
+.header__title--span {
+  display: block;
+  font-family: "Noto Serif", "Times New Roman", serif;
   font-style: italic;
   font-weight: normal;
   font-size: 58px;
   line-height: 72px;
-  color: #FF976B;
+  color: #ff976b;
 }
 
-  .header-title {
+.header__title {
   font-family: "Inter", "Arial", sans-serif;
-  font-style: normal;  
+  font-style: normal;
   font-weight: 500;
   font-size: 58px;
   line-height: 72px;
   margin-left: 80px;
 }
 
-.header-title span{
+.header__title--span {
   display: block;
 }
 
-.header-description{
+.header__description {
   font-family: "Inter", "Arial", sans-serif;
   font-style: normal;
   font-weight: normal;
@@ -95,7 +97,7 @@ a{color: black;
   max-width: 683px;
 }
 
-.header-info {
+.header__info {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
@@ -109,24 +111,24 @@ a{color: black;
   font-weight: 500;
   font-size: 16px;
   line-height: 20px;
-  color: #6F6F6F;
+  color: #6f6f6f;
 }
 
-.header-hours{
+.header__hours {
   font-family: "Inter", "Arial", sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 20px;
 }
 
-.header-address{
- font-family: "Inter", "Arial", sans-serif;
- font-weight: 500;
- font-size: 16px;
- line-height: 20px;
+.header__address {
+  font-family: "Inter", "Arial", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
 }
 
-.header-image{
+.header__image {
   position: absolute;
   width: 646px;
   height: 568px;

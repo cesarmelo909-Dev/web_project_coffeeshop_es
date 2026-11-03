@@ -1,0 +1,135 @@
+
+/* Este seria mi Setup general del mi header*/
+
+header {
+  background-color: #FFFFFF;
+  background-image: url("background_header.svg");
+  background-size:cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 720px;
+  max-height: 800px;
+  height: 100vh;
+  position: relative;
+}
+
+
+/* Este seria mi Setup general de mi body*/
+
+body {
+  min-width: 1100px;
+  max-width: 1600px;
+  margin: 0 auto;
+
+  font-family: "Inter", "Arial", sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  color: #000000;
+}
+
+@media (min-width: 1600px) {
+    body{margin: auto;}
+}
+
+/* Esto debe ser lo que contiene la primera altura de mi Web - Header top*/
+
+.header-top {
+  display: flex;
+  flex-direction: row;
+  padding: 30px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+a{color: black;
+  font-style: normal;
+  text-decoration: none;
+  font-family: "Inter", "Arial", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.logo{
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+  list-style: none;
+}
+
+.span-accent{
+  font-family:"Noto Serif", "Times New Roman", serif;
+  font-style: italic;
+  font-weight: normal;
+  font-size: 58px;
+  line-height: 72px;
+  color: #FF976B;
+}
+
+  .header-title {
+  font-family: "Inter", "Arial", sans-serif;
+  font-style: normal;  
+  font-weight: 500;
+  font-size: 58px;
+  line-height: 72px;
+  margin-left: 80px;
+}
+
+.header-title span{
+  display: block;
+}
+
+.header-description{
+  font-family: "Inter", "Arial", sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 20px;
+  line-height: 30px;
+  margin-left: 80px;
+  max-width: 683px;
+}
+
+.header-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  position: absolute;
+  bottom: 40px;
+  left: 80px;
+  width: calc(100% - 160px);
+
+  font-family: "Inter", "Arial", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  color: #6F6F6F;
+}
+
+.header-hours{
+  font-family: "Inter", "Arial", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.header-address{
+ font-family: "Inter", "Arial", sans-serif;
+ font-weight: 500;
+ font-size: 16px;
+ line-height: 20px;
+}
+
+.header-image{
+  position: absolute;
+  width: 646px;
+  height: 568px;
+  top: 124px;
+  right: 5px;
+}

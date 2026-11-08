@@ -2,7 +2,7 @@
 
 header {
   background-color: #ffffff;
-  background-image: url("../Images/background_header.svg");
+  background-image: url("../images/background_header.svg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -17,7 +17,7 @@ header {
 body {
   min-width: 1100px;
   max-width: 1600px;
-  width: 100vw;
+  width: 100%;
   margin: 0 auto;
   font-family: "Inter", "Arial", sans-serif;
   font-style: normal;
@@ -62,6 +62,14 @@ a {
   padding: 0;
   gap: 20px;
   list-style: none;
+}
+
+.nav__links a {
+  transition: color 0.3s ease;
+}
+
+.nav__links a:hover {
+  color: #ff976b;
 }
 
 .header__title--span {
@@ -152,9 +160,6 @@ a {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  min-height: 720px;
-  max-height: 800px;
-  height: 100vh;
   padding: 100px 0 120px 0;
 }
 
@@ -238,13 +243,15 @@ a {
   display: flex;
   align-self: center;
   gap: 12px;
+  align-items: center;
 }
 
 .form__terms input[type="checkbox"] {
+  box-sizing: border-box;
   appearance: none;
   width: 20px;
   height: 20px;
-  border: 1px solid #000000;
+  border: 1px solid #4f4f4f;
   border-radius: 2px;
   background-color: #ffffff;
   cursor: pointer;
@@ -306,11 +313,11 @@ footer {
 .footer__social {
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
   gap: 20px;
 }
 
 .footer__title {
-  align-self: flex-end;
   align-items: end;
   font-family: "Inter";
   font-style: normal;
@@ -328,7 +335,6 @@ footer {
   list-style: none;
   padding: 0;
   margin: 0;
-  align-items: end;
 }
 
 .footer__link {
@@ -336,8 +342,8 @@ footer {
   align-items: center;
   gap: 10px;
   color: #ffffff;
-  align-items: end;
   transition: color 0.3s ease;
+  font-weight: normal;
 }
 
 .footer__link:hover {
@@ -364,5 +370,6 @@ footer {
   padding-bottom: 60px;
   padding-left: 80px;
   margin: 0;
+  position: relative;
   z-index: 1;
 }

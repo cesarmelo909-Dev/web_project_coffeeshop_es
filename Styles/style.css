@@ -17,8 +17,8 @@ header {
 body {
   min-width: 1100px;
   max-width: 1600px;
+  width: 100vw;
   margin: 0 auto;
-
   font-family: "Inter", "Arial", sans-serif;
   font-style: normal;
   font-weight: normal;
@@ -134,4 +134,235 @@ a {
   height: 568px;
   top: 124px;
   right: 5px;
+}
+
+.form__fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.content {
+  background-color: #ffd6c5;
+  background-image: url("../Images/background_reservation.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 720px;
+  max-height: 800px;
+  height: 100vh;
+  padding: 100px 0 120px 0;
+}
+
+.reservation {
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+}
+
+.form__title {
+  margin-bottom: 80px;
+  margin-top: 0;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 52px;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  max-width: 385px;
+  width: 385px;
+  gap: 32px;
+}
+
+.form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form__label {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: normal;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.form__input {
+  box-sizing: border-box;
+  height: 60px;
+  width: 100%;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  border: 1px solid #838383;
+  padding-left: 15px;
+  border-radius: 4px;
+}
+
+.form__input::placeholder {
+  color: #838383;
+}
+
+.form__button {
+  box-sizing: border-box;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  height: 60px;
+  color: #ffffff;
+  background-color: #e96e3a;
+  border: none;
+  border-radius: 4px;
+  transition: opacity 0.3s ease;
+}
+
+.form__button:hover {
+  opacity: 0.7;
+}
+
+.form__terms {
+  display: flex;
+  align-self: center;
+  gap: 12px;
+}
+
+.form__terms input[type="checkbox"] {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #000000;
+  border-radius: 2px;
+  background-color: #ffffff;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+}
+
+.form__terms input[type="checkbox"]::after {
+  content: "";
+  width: 6px;
+  height: 10px;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  transform: rotate(45deg);
+  opacity: 0;
+}
+
+.form__terms input[type="checkbox"]:checked {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.form__terms input[type="checkbox"]:checked::after {
+  opacity: 1;
+}
+
+footer {
+  background-color: #d35722;
+  position: relative;
+}
+
+.footer__contact {
+  padding-top: 60px;
+  padding-left: 80px;
+  padding-right: 80px;
+  justify-content: space-between;
+  flex-direction: row;
+  display: flex;
+  z-index: 1;
+}
+
+.footer__circle {
+  position: absolute;
+  background-color: #e96e3a;
+  border-radius: 50%;
+  width: 340px;
+  height: 340px;
+  z-index: 0;
+  left: -44px;
+  bottom: 128px;
+}
+
+.logo__footer {
+  width: 105px;
+  height: 39px;
+  z-index: 1;
+}
+
+.footer__social {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer__title {
+  align-self: flex-end;
+  align-items: end;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+  margin: 0;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  align-items: end;
+}
+
+.footer__link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  align-items: end;
+  transition: color 0.3s ease;
+}
+
+.footer__link:hover {
+  color: #ffd6c5;
+}
+
+.footer__link-item {
+  list-style: none;
+}
+
+.footer__icon {
+  width: 16px;
+  height: 16px;
+}
+
+.footer__copyright {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+  padding-top: 108px;
+  padding-bottom: 60px;
+  padding-left: 80px;
+  margin: 0;
+  z-index: 1;
 }

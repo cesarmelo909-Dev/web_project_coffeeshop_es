@@ -63,9 +63,117 @@
     </header>
 
     <main class="content">
-      <section id="reservation"></section>
+      <section id="reservation" class="reservation">
+        <h2 class="form__title">Reservar una mesa</h2>
+        <form class="form" action="#" method="get">
+          <fieldset class="form__fieldset">
+            <div class="form__field">
+              <label for="name" class="form__label">Nombre *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Nombre"
+                required
+                class="form__input"
+              />
+            </div>
+
+            <div class="form__field">
+              <label for="comensales" class="form__label"
+                >Número de comensales *</label
+              >
+              <input
+                type="number"
+                id="comensales"
+                name="comensales"
+                min="1"
+                max="8"
+                placeholder="1-8"
+                required
+                class="form__input"
+              />
+            </div>
+
+            <div class="form__field">
+              <label for="datetime" class="form__label">Fecha y hora *</label>
+              <input
+                type="datetime-local"
+                id="datetime"
+                name="datetime"
+                placeholder="dd/mm/aaaa"
+                required
+                class="form__input"
+              />
+            </div>
+
+            <div class="form__field">
+              <label for="email" class="form__label"
+                >Tu correo electrónico *</label
+              >
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="email@email.com"
+                required
+                class="form__input"
+              />
+            </div>
+          </fieldset>
+          <button type="submit" class="form__button">Reservar</button>
+
+          <label for="terms" class="form__terms">
+            <input type="checkbox" id="terms" name="terms" required />
+            Acepto los términos de uso
+          </label>
+        </form>
+      </section>
     </main>
 
-    <footer class="footer" id="contact"></footer>
+    <footer id="contact">
+      <div class="footer__contact">
+        <div class="footer__circle"></div>
+        <img
+          class="logo__footer"
+          src="images/logo_coffeeshop_light.svg"
+          alt="Logotipo footer de Triple Espresso"
+        />
+        <div class="footer__social">
+          <h2 class="footer__title">Redes sociales</h2>
+          <ul class="footer__links">
+            <li class="footer__link-item">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer__link"
+              >
+                <img
+                  class="footer__icon"
+                  src="images/facebook_white.svg"
+                  alt="Facebook Icon"
+                />Facebook</a
+              >
+            </li>
+            <li class="footer__link-item">
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer__link"
+              >
+                <img
+                  class="footer__icon"
+                  src="images/instagram_white.svg"
+                  alt="Instagram Icon"/>
+                Instagram</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copyright">© 2026 Cesar Melo</p>
+    </footer>
   </body>
 </html>
